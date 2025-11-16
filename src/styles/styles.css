@@ -1,0 +1,244 @@
+@font-face {
+  font-family: "Barlow";
+  src: url("/src/assets/fonts/Barlow-Medium.woff2") format("woff2");
+  font-weight: medium;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Heebo";
+  src: url("/src/assets/fonts/Heebo-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Young Serif";
+  src: url("/src/assets/fonts/YoungSerif-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("/src/assets/fonts/Outfit-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  background-color: #ffffff;
+}
+
+.wrapper {
+  min-width: 100vh;
+  overflow: hidden;
+
+  display: flex;
+  justify-content: space-between;
+  margin: 130px 30px 0px 30px;
+}
+
+.page {
+  width: 700px;
+}
+
+.page__title {
+  padding: 0px 0px 40px 0px;
+  font-size: 72px;
+  font-family: "Barlow";
+  color: #3e54a3;
+  font-weight: medium;
+  line-height: 100%;
+}
+
+.img-top {
+  width: 90%;
+  height: auto;
+}
+
+.text {
+  font-size: 20px;
+  line-height: 160%;
+  color: #1c2022;
+  font-family: "Heebo";
+  font-weight: normal;
+}
+
+.page__text {
+  margin: 0px 0px 170px 0px;
+}
+
+.title {
+  padding: 0px 0px 40px 0px;
+  font-size: 32px;
+  line-height: 100%;
+  font-family: "Barlow";
+  font-weight: 600;
+  color: #1c2022;
+}
+
+.wrapper2 {
+  display: flex;
+  flex-direction: column;
+}
+
+.about1,
+.about2 {
+  display: flex;
+  width: 623px;
+  height: 200px;
+}
+
+.a-page-title {
+  text-decoration: none;
+  color: #3e54a3;
+}
+
+.a-page-text {
+  font-size: 24px;
+  color: #1c2022;
+}
+
+.a-about2-text {
+  color: #1c2022;
+}
+
+.img-arrow {
+  padding: 0px 0px 0px 25px;
+  vertical-align: middle;
+}
+
+.a-html {
+  text-decoration: none;
+  color: #1c2022;
+}
+
+.wrapper-guide {
+  min-width: 100vh;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.block {
+  display: flex;
+  justify-content: space-around;
+}
+
+.body-main {
+  background-color: #f3e5d7;
+  font-family: "Outfit";
+  color: #5F564D;
+  font-weight: normal;
+  font-size: 16px;
+}
+
+.main-wrapper {
+  max-width: 750px;
+  max-height: auto;
+  display: flex;
+  flex-direction: column;
+  margin: 70px auto;
+  background-color: #ffffff;
+  box-sizing: border-box;
+  border-radius: 15px;
+}
+
+.content {
+  margin: 40px;
+}
+
+.main__img {
+  display: block;
+  margin: auto;
+}
+
+.main__title {
+  font-family: "Young Serif";
+  color: #312E2C;
+  font-size: 40px;
+  margin: 40px 0px 25px 0px;
+}
+
+.main__list-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #7a284e;
+}
+
+.main-block__title {
+  font-family: "Young Serif";
+  font-weight: normal;
+  font-size: 28px;
+  color: #854632;
+  margin: 30px 0px 30px 0px;
+}
+
+.main-block1 {
+  max-width: 655px;
+  max-height: auto;
+  background-color: #fff7fb;
+  margin-top: 32px;
+  padding: 24px;
+}
+
+.main__text,
+.main__list-text,
+.main-block__list,
+.main-block__text {
+  line-height: 1.5;
+}
+
+.main-block2,
+.main-block3 {
+  border-bottom: 1px solid #e3ddd7;
+  margin: 30px 0px;
+}
+
+.marker-circle li::marker {
+  font-size: 70%;
+  color: #7a284e;
+}
+
+.marker-circle li {
+  padding: 10px;
+}
+
+.marker-list li::marker {
+  color: #854632;
+  font-size: 16px;
+  font-weight: bold;
+  font-family: "Outfit";
+}
+
+.table-nutrition {
+  width: 100%;
+}
+
+.td-cell {
+  display: flex;
+  justify-content: space-between;
+}
+
+.table-nutrition td {
+  border-bottom: 1px solid #e3ddd7;
+  padding: 15px 250px 15px 30px;
+}
+
+.table-nutrition tr:last-child td {
+  border-bottom: none;
+}
+span:nth-child(even) {
+  color: #854632;
+  font-weight: bold;
+}
+
+.marker-list li {
+  padding: 10px;
+}
